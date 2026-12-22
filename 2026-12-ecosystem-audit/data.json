@@ -1,0 +1,622 @@
+{
+  "auditedAt": "2026-12-22T14:49:21.221Z",
+  "validator": "@llms-txt-wg/validator@0.1.1",
+  "count": 20,
+  "results": [
+    {
+      "url": "https://llmstxt.org/llms.txt",
+      "finalUrl": "https://llmstxt.org/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 632,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 1,
+      "entries": 3,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "recommended",
+      "diagnostics": [],
+      "elapsedMs": 502
+    },
+    {
+      "url": "https://docs.anthropic.com/llms.txt",
+      "finalUrl": "https://platform.claude.com/docs/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 159751,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 5,
+      "entries": 923,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 523
+    },
+    {
+      "url": "https://platform.openai.com/llms.txt",
+      "finalUrl": "https://developers.openai.com/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 6785,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 5,
+      "entries": 45,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 470
+    },
+    {
+      "url": "https://developers.cloudflare.com/llms.txt",
+      "finalUrl": "https://developers.cloudflare.com/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 17051,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 9,
+      "entries": 113,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "recommended",
+      "diagnostics": [],
+      "elapsedMs": 429
+    },
+    {
+      "url": "https://docs.stripe.com/llms.txt",
+      "finalUrl": "https://docs.stripe.com/llms.txt",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "byteLength": 101053,
+      "hasCachingHeader": false,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 27,
+      "entries": 485,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-caching-header",
+          "severity": "info",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 610
+    },
+    {
+      "url": "https://nextjs.org/docs/llms.txt",
+      "finalUrl": "https://nextjs.org/docs/llms.txt",
+      "status": 200,
+      "contentType": "text/plain;charset=UTF-8",
+      "byteLength": 54247,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 7,
+      "entries": 313,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "recommended",
+      "diagnostics": [],
+      "elapsedMs": 504
+    },
+    {
+      "url": "https://vercel.com/llms.txt",
+      "finalUrl": "https://vercel.com/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 15689,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 11,
+      "entries": 85,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 459
+    },
+    {
+      "url": "https://supabase.com/llms.txt",
+      "finalUrl": "https://supabase.com/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 99519,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 4,
+      "entries": 966,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "duplicate-link",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 481
+    },
+    {
+      "url": "https://docs.cursor.com/llms.txt",
+      "finalUrl": "https://docs.grok.com/build",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "byteLength": 9997,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 5,
+      "entries": 110,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "h1-not-first",
+          "severity": "warning",
+          "level": "core"
+        },
+        {
+          "code": "preamble-heading",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "multiple-h1",
+          "severity": "warning",
+          "level": "core"
+        },
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "relative-without-base-url",
+          "severity": "info",
+          "level": "extended"
+        }
+      ],
+      "elapsedMs": 712
+    },
+    {
+      "url": "https://mintlify.com/docs/llms.txt",
+      "finalUrl": "https://www.mintlify.com/docs/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 26228,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 7,
+      "entries": 100,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "relative-without-base-url",
+          "severity": "info",
+          "level": "extended"
+        }
+      ],
+      "elapsedMs": 578
+    },
+    {
+      "url": "https://www.gitbook.com/llms.txt",
+      "finalUrl": "https://www.gitbook.com/llms.txt",
+      "status": 200,
+      "contentType": "text/plain;charset=utf-8",
+      "byteLength": 15105,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 15,
+      "entries": 100,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 391
+    },
+    {
+      "url": "https://fastht.ml/llms.txt",
+      "finalUrl": "https://fastht.ml/llms.txt",
+      "status": 404,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 13,
+      "hasCachingHeader": false,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 0,
+      "entries": 0,
+      "hasOptionalSection": false,
+      "valid": false,
+      "level": "none",
+      "diagnostics": [
+        {
+          "code": "http-status",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "h1-not-first",
+          "severity": "warning",
+          "level": "core"
+        },
+        {
+          "code": "missing-h1",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-sections",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-caching-header",
+          "severity": "info",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 352
+    },
+    {
+      "url": "https://docs.pydantic.dev/latest/llms.txt",
+      "finalUrl": "https://pydantic.dev/docs/validation/latest/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 10826,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 9,
+      "entries": 91,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "h1-not-first",
+          "severity": "warning",
+          "level": "core"
+        },
+        {
+          "code": "multiple-h1",
+          "severity": "warning",
+          "level": "core"
+        },
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 473
+    },
+    {
+      "url": "https://huggingface.co/llms.txt",
+      "finalUrl": "https://huggingface.co/llms.txt",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "byteLength": 59501,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 0,
+      "entries": 0,
+      "hasOptionalSection": false,
+      "valid": false,
+      "level": "none",
+      "diagnostics": [
+        {
+          "code": "http-status",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "html-content-type",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "html-body",
+          "severity": "error",
+          "level": "core"
+        }
+      ],
+      "elapsedMs": 411
+    },
+    {
+      "url": "https://docs.github.com/llms.txt",
+      "finalUrl": "https://docs.github.com/llms.txt",
+      "status": 200,
+      "contentType": "text/markdown; charset=utf-8",
+      "byteLength": 28642,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 14,
+      "entries": 117,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "recommended",
+      "diagnostics": [],
+      "elapsedMs": 424
+    },
+    {
+      "url": "https://www.typescriptlang.org/llms.txt",
+      "finalUrl": "https://www.typescriptlang.org/llms.txt",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8",
+      "byteLength": 9379,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 0,
+      "entries": 0,
+      "hasOptionalSection": false,
+      "valid": false,
+      "level": "none",
+      "diagnostics": [
+        {
+          "code": "http-status",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "html-content-type",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "html-body",
+          "severity": "error",
+          "level": "core"
+        }
+      ],
+      "elapsedMs": 386
+    },
+    {
+      "url": "https://astro.build/llms.txt",
+      "finalUrl": "https://docs.astro.build/llms.txt",
+      "status": 404,
+      "contentType": null,
+      "byteLength": 0,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 0,
+      "entries": 0,
+      "hasOptionalSection": false,
+      "valid": false,
+      "level": "none",
+      "diagnostics": [
+        {
+          "code": "http-status",
+          "severity": "error",
+          "level": "core"
+        },
+        {
+          "code": "empty-file",
+          "severity": "error",
+          "level": "core"
+        }
+      ],
+      "elapsedMs": 415
+    },
+    {
+      "url": "https://modelcontextprotocol.io/llms.txt",
+      "finalUrl": "https://modelcontextprotocol.io/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 51306,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 0,
+      "entries": 0,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-sections",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 430
+    },
+    {
+      "url": "https://svelte.dev/llms.txt",
+      "finalUrl": "https://svelte.dev/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 2129,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": true,
+      "sections": 4,
+      "entries": 7,
+      "hasOptionalSection": false,
+      "valid": true,
+      "level": "recommended",
+      "diagnostics": [],
+      "elapsedMs": 406
+    },
+    {
+      "url": "https://bun.sh/llms.txt",
+      "finalUrl": "https://bun.sh/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "byteLength": 33834,
+      "hasCachingHeader": true,
+      "hasBaseUrl": false,
+      "hasLastUpdated": false,
+      "hasSummary": false,
+      "sections": 2,
+      "entries": 321,
+      "hasOptionalSection": true,
+      "valid": true,
+      "level": "core",
+      "diagnostics": [
+        {
+          "code": "missing-summary",
+          "severity": "warning",
+          "level": "recommended"
+        },
+        {
+          "code": "missing-descriptions",
+          "severity": "warning",
+          "level": "recommended"
+        }
+      ],
+      "elapsedMs": 916
+    }
+  ]
+}
